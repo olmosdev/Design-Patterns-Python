@@ -140,11 +140,13 @@ More info:
 
 + [Máquinas de Estados Finitos - Game Manual 0](https://gm0.org/es/latest/docs/software/concepts/finite-state-machines.html)
 
+# Proxy (structural pattern)
 
+The pattern centers on having an object that acts as an intermediary for another object. A proxy controls access to the original object, allowing you to do something before or after the request reaches the original object.
 
+![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Proxy.png)
 
-
-
+More info: [Proxy](https://refactoring.guru/es/design-patterns/proxy)
 
 
 

@@ -148,6 +148,20 @@ The pattern centers on having an object that acts as an intermediary for another
 
 More info: [Proxy](https://refactoring.guru/es/design-patterns/proxy)
 
+# Adapter (structural pattern)
 
+Adapter is a design pattern that enables collaboration between objects with incompatible interfaces.
+
+The adapter attempts to reconcile the differences between two interfaces or classes that would otherwise be incompatible. It does this by wrapping one of the classes in a layer that allows it to communicate with the other.
+
+![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Adapter.png)
+
+More info: 
+
++ https://dev.to/kalkwst/adapter-pattern-in-c-305a
+
++ https://refactoring.guru/es/design-patterns/adapter
+
++ https://www.geeksforgeeks.org/system-design/adapter-pattern/
 
 To be continued...

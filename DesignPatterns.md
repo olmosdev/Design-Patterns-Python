@@ -164,4 +164,16 @@ More info:
 
 + https://www.geeksforgeeks.org/system-design/adapter-pattern/
 
+# Composite (structural pattern)
+
+The Composite design pattern allows us to build complex structures from much simpler ones; we can create composite structures that are made up of other smaller structures.
+
+![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Composite.png)
+
+More info: 
+
++ https://refactoring.guru/es/design-patterns/composite
+
++ https://reactiveprogramming.io/blog/es/patrones-de-diseno/composite
+
 To be continued...

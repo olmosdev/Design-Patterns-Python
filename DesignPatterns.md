@@ -12,7 +12,7 @@ The strategy pattern allows you to maintain a set of algorithms from which the c
 
 It helps to extend behaviors without modifying other existing behaviors. It is useful for new changes in requirements or functionalities in systems.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Strategy.png)
+![](./assets/Strategy.png)
 
 More info: [Strategy (patrón de diseño) - Wikipedia, la enciclopedia libre](https://es.wikipedia.org/wiki/Strategy_(patr%C3%B3n_de_dise%C3%B1o))
 
@@ -20,7 +20,7 @@ More info: [Strategy (patrón de diseño) - Wikipedia, la enciclopedia libre](ht
 
 In object-oriented programming, the decorator pattern is a design pattern that allows behavior to be added to an individual object, dynamically, without affecting the behavior of other instances of the same class. The decorator pattern is often useful for adhering to the Single Responsibility Principle, as it allows functionality to be divided between classes with unique areas of concern as well as to the Open-Closed Principle, by allowing the functionality of a class to be extended without being modified. Decorator use can be more efficient than subclassing, because an object's behavior can be augmented without defining an entirely new object.
 
-![Decorator](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Decorator.png)
+![Decorator](./assets/Decorator.png)
 
 More info: [Decorator pattern - Wikipedia](https://en.wikipedia.org/wiki/Decorator_pattern)
 
@@ -28,7 +28,7 @@ More info: [Decorator pattern - Wikipedia](https://en.wikipedia.org/wiki/Decorat
 
 Observer Design Pattern is a behavioral pattern that establishes a one-to-many dependency between objects. When the subject changes its state, all its observers are automatically notified and updated. It focuses on enabling efficient communication and synchronization between objects in response to state changes.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Observer.png)
+![](./assets/Observer.png)
 
 More info: [Observer Design Pattern - GeeksforGeeks](https://www.geeksforgeeks.org/system-design/observer-pattern-set-1-introduction/)
 
@@ -36,7 +36,7 @@ More info: [Observer Design Pattern - GeeksforGeeks](https://www.geeksforgeeks.o
 
 Dependency injection is a programming technique that makes a class independent of its dependencies. It achieves that by decoupling the usage of an object from its creation. This helps you to follow SOLID’s dependency inversion and single responsibility principles.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Dependency_Injection.png)
+![](./assets/Dependency_Injection.png)
 
 More info: [Design Patterns Explained – Dependency Injection- Stackify](https://stackify.com/dependency-injection/)
 
@@ -44,7 +44,7 @@ More info: [Design Patterns Explained – Dependency Injection- Stackify](https:
 
 This pattern allows you to create objects without specifying the object type.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Factory%20Method.png)
+![](./assets/Factory%20Method.png)
 
 More info: [Factory method pattern - Wikipedia](https://en.wikipedia.org/wiki/Factory_method_pattern)
 
@@ -52,7 +52,7 @@ More info: [Factory method pattern - Wikipedia](https://en.wikipedia.org/wiki/Fa
 
 An object has a state. Depending on its state, it will have different behaviors. This behavior can change at runtime. Protects from unexpected behavior.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/State.png)
+![](./assets/State.png)
 
 More info: [State Design Pattern - GeeksforGeeks](https://www.geeksforgeeks.org/system-design/state-design-pattern/) and [State](https://refactoring.guru/design-patterns/state)
 
@@ -60,7 +60,7 @@ More info: [State Design Pattern - GeeksforGeeks](https://www.geeksforgeeks.org/
 
 It's useful when dealing with objects that have very large constructors—objects that require a great deal of complexity to create. It allows you to create a complex object step by step.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Builder.png)
+![](./assets/Builder.png)
 
 More info: [Builder](https://refactoring.guru/design-patterns/builder) or [Builder Design Pattern - GeeksforGeeks](https://www.geeksforgeeks.org/system-design/builder-design-pattern/) or [Builder Design Pattern - DEV Community](https://dev.to/srishtikprasad/builder-design-pattern-3a7j)
 
@@ -68,7 +68,7 @@ More info: [Builder](https://refactoring.guru/design-patterns/builder) or [Build
 
 It serves to separate the actions of "what do you do?" from "how do you do it?". In other words, "lets you split a large class or a set of closely related classes into two separate hierarchies—abstraction and implementation—which can be developed independently of each other." It defines a bridge between an abstraction that you will actually use in your system and a smaller implementation that you can scale, being able to change its behavior without needing to modify the abstraction that you will actually use in your system. That is the goal of Bridge: to separate the "what" from the "how".
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Bridge.png)
+![](./assets/Bridge.png)
 
 More info: [Bridge](https://refactoring.guru/design-patterns/bridge)
 
@@ -76,7 +76,7 @@ More info: [Bridge](https://refactoring.guru/design-patterns/bridge)
 
 A design pattern that manages collections to allow for iterations without exposing the logic. We can define who comes next.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Iterator.png)
+![](./assets/Iterator.png)
 
 More info: [Iterator](https://refactoring.guru/es/design-patterns/iterator)
 
@@ -84,7 +84,7 @@ More info: [Iterator](https://refactoring.guru/es/design-patterns/iterator)
 
 This pattern seeks to group a set of classes that have a common function called families, which are created through a Factory. This pattern is especially useful when we need to have certain families of classes to solve a problem. However, it may be necessary to create parallel implementations of these classes to solve the same problem but with a different implementation.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Abstract%20Factory.png)
+![](./assets/Abstract%20Factory.png)
 
 More info:
 
@@ -96,7 +96,7 @@ More info:
 
 This pattern clones objects. It arises from the need to clone an object which requires a lot of computational resources to create. Its construction required a lot of time since it was possible to consult APIs or Databases. It allows us to copy existing objects without the code depending on their classes. Its functionality in cloning objects, these new objects are created through a pool of prototypes previously prepared and stored.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Prototype.png)
+![](./assets/Prototype.png)
 
 More info:
 
@@ -110,7 +110,7 @@ The Registry pattern serves as a centralized directory (a "map") that stores ref
 
 Note: This pattern is not from this course; it's an extra resource I found on YouTube from a great channel called "Código Espinoza - Automatiza tu Vida" (Reference in the links).
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Registry.png)
+![](./assets/Registry.png)
 
 More info:
 
@@ -130,7 +130,7 @@ Finite state machines (FSM) in programming are computational models that define 
 
 Note: This is not a pattern and does not come in the course, but it is a technique that can be used to avoid using a lot of if-else with boolean flags.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/FSM.png)
+![](./assets/FSM.png)
 
 More info: 
 
@@ -144,7 +144,7 @@ More info:
 
 The pattern centers on having an object that acts as an intermediary for another object. A proxy controls access to the original object, allowing you to do something before or after the request reaches the original object.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Proxy.png)
+![](./assets/Proxy.png)
 
 More info: [Proxy](https://refactoring.guru/es/design-patterns/proxy)
 
@@ -154,7 +154,7 @@ Adapter is a design pattern that enables collaboration between objects with inco
 
 The adapter attempts to reconcile the differences between two interfaces or classes that would otherwise be incompatible. It does this by wrapping one of the classes in a layer that allows it to communicate with the other.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Adapter.png)
+![](./assets/Adapter.png)
 
 More info: 
 
@@ -168,12 +168,25 @@ More info:
 
 The Composite design pattern allows us to build complex structures from much simpler ones; we can create composite structures that are made up of other smaller structures.
 
-![](/home/gabyolmos/Escritorio/Curso%20de%20Patrones%20de%20Diseño%20en%20Python/assets/Composite.png)
+![](./assets/Composite.png)
 
 More info: 
 
 + https://refactoring.guru/es/design-patterns/composite
 
 + https://reactiveprogramming.io/blog/es/patrones-de-diseno/composite
+
+
+# Flyweight (structural pattern)
+
+Flyweight is a structural design pattern that allows you to keep more objects within the available RAM by sharing common parts of the state among multiple objects, rather than keeping all the information in each object.
+
+![](./assets/Flyweight.png)
+
+More info:
+
++ https://refactoring.guru/es/design-patterns/flyweight
+
++ https://devexpert.io/blog/flyweight-patrones-diseno
 
 To be continued...

@@ -189,4 +189,16 @@ More info:
 
 + https://devexpert.io/blog/flyweight-patrones-diseno
 
+# Flyweight (structural pattern)
+
+This pattern is characterized by hiding the complexity of interacting with a set of subsystems by providing a high-level interface, which handles communication with all the necessary subsystems. It offers a simplified interface to a library, a framework, or any other complex group of classes.
+
+![](./assets/Facade.png)
+
+More info:
+
++ https://refactoring.guru/es/design-patterns/facade
+
++ https://reactiveprogramming.io/blog/es/patrones-de-diseno/facade
+
 To be continued...

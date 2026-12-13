@@ -201,4 +201,14 @@ More info:
 
 + https://reactiveprogramming.io/blog/es/patrones-de-diseno/facade
 
+# Chain of Responsibility (behavioral pattern)
+
+It is a behavioral design pattern that allows you to pass requests along a chain of handlers. Upon receiving a request, each handler decides whether to process it or pass it on to the next handler in the chain.
+![](./assets/Chain_of_Responsibility.png)
+
+More info:
+
++ https://refactoring.guru/es/design-patterns/chain-of-responsibility
++ https://reactiveprogramming.io/blog/es/patrones-de-diseno/chain-of-responsability
+
 To be continued...
